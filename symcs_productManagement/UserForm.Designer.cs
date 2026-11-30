@@ -32,54 +32,40 @@
             this.label2 = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
             this.tabControl1 = new System.Windows.Forms.TabControl();
-            this.tabPage1 = new System.Windows.Forms.TabPage();
-            this.tabPage2 = new System.Windows.Forms.TabPage();
-            this.button1 = new System.Windows.Forms.Button();
-            this.pictureBox1 = new System.Windows.Forms.PictureBox();
-            this.button4 = new System.Windows.Forms.Button();
-            this.button3 = new System.Windows.Forms.Button();
-            this.comboBox2 = new System.Windows.Forms.ComboBox();
-            this.comboBox1 = new System.Windows.Forms.ComboBox();
-            this.label9 = new System.Windows.Forms.Label();
-            this.label10 = new System.Windows.Forms.Label();
-            this.label8 = new System.Windows.Forms.Label();
-            this.textBox5 = new System.Windows.Forms.TextBox();
-            this.label6 = new System.Windows.Forms.Label();
-            this.textBox3 = new System.Windows.Forms.TextBox();
-            this.label5 = new System.Windows.Forms.Label();
-            this.textBox2 = new System.Windows.Forms.TextBox();
-            this.button2 = new System.Windows.Forms.Button();
+            this.productTabPage = new System.Windows.Forms.TabPage();
+            this.productSearchButton = new System.Windows.Forms.Button();
             this.radioButton2 = new System.Windows.Forms.RadioButton();
             this.radioButton1 = new System.Windows.Forms.RadioButton();
             this.label4 = new System.Windows.Forms.Label();
-            this.textBox1 = new System.Windows.Forms.TextBox();
+            this.productSearchBox = new System.Windows.Forms.TextBox();
             this.dataGridView1 = new System.Windows.Forms.DataGridView();
-            this.textBox33 = new System.Windows.Forms.TextBox();
-            this.textBox32 = new System.Windows.Forms.TextBox();
-            this.textBox4 = new System.Windows.Forms.TextBox();
+            this.requestTabPage = new System.Windows.Forms.TabPage();
+            this.requestDay = new System.Windows.Forms.TextBox();
+            this.requestMonth = new System.Windows.Forms.TextBox();
+            this.requestYear = new System.Windows.Forms.TextBox();
             this.radioButton17 = new System.Windows.Forms.RadioButton();
-            this.button14 = new System.Windows.Forms.Button();
-            this.button15 = new System.Windows.Forms.Button();
-            this.button16 = new System.Windows.Forms.Button();
+            this.requestDeleteButton = new System.Windows.Forms.Button();
+            this.requestModifyButton = new System.Windows.Forms.Button();
+            this.requestAddButton = new System.Windows.Forms.Button();
             this.label20 = new System.Windows.Forms.Label();
             this.label21 = new System.Windows.Forms.Label();
-            this.textBox12 = new System.Windows.Forms.TextBox();
-            this.label22 = new System.Windows.Forms.Label();
-            this.textBox13 = new System.Windows.Forms.TextBox();
-            this.label23 = new System.Windows.Forms.Label();
-            this.textBox14 = new System.Windows.Forms.TextBox();
-            this.button17 = new System.Windows.Forms.Button();
+            this.requestAmountTextBox = new System.Windows.Forms.TextBox();
+            this.productIDTextBox2 = new System.Windows.Forms.TextBox();
+            this.requestSearchButton = new System.Windows.Forms.Button();
             this.radioButton7 = new System.Windows.Forms.RadioButton();
             this.radioButton8 = new System.Windows.Forms.RadioButton();
             this.label24 = new System.Windows.Forms.Label();
-            this.textBox15 = new System.Windows.Forms.TextBox();
+            this.requestSearchBox = new System.Windows.Forms.TextBox();
             this.dataGridView4 = new System.Windows.Forms.DataGridView();
+            this.button1 = new System.Windows.Forms.Button();
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.label22 = new System.Windows.Forms.Label();
             this.tabControl1.SuspendLayout();
-            this.tabPage1.SuspendLayout();
-            this.tabPage2.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
+            this.productTabPage.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
+            this.requestTabPage.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView4)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
             // 
             // label1
@@ -104,205 +90,45 @@
             this.label3.AutoSize = true;
             this.label3.Location = new System.Drawing.Point(570, 12);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(214, 15);
+            this.label3.Size = new System.Drawing.Size(149, 15);
             this.label3.TabIndex = 10;
-            this.label3.Text = "간호부 | 김민지님 환영합니다.";
+            this.label3.Text = "간호부 | 환영합니다.";
             // 
             // tabControl1
             // 
-            this.tabControl1.Controls.Add(this.tabPage1);
-            this.tabControl1.Controls.Add(this.tabPage2);
+            this.tabControl1.Controls.Add(this.productTabPage);
+            this.tabControl1.Controls.Add(this.requestTabPage);
             this.tabControl1.Location = new System.Drawing.Point(13, 66);
             this.tabControl1.Name = "tabControl1";
             this.tabControl1.SelectedIndex = 0;
             this.tabControl1.Size = new System.Drawing.Size(775, 523);
             this.tabControl1.TabIndex = 11;
             // 
-            // tabPage1
+            // productTabPage
             // 
-            this.tabPage1.Controls.Add(this.button4);
-            this.tabPage1.Controls.Add(this.button3);
-            this.tabPage1.Controls.Add(this.comboBox2);
-            this.tabPage1.Controls.Add(this.comboBox1);
-            this.tabPage1.Controls.Add(this.label9);
-            this.tabPage1.Controls.Add(this.label10);
-            this.tabPage1.Controls.Add(this.label8);
-            this.tabPage1.Controls.Add(this.textBox5);
-            this.tabPage1.Controls.Add(this.label6);
-            this.tabPage1.Controls.Add(this.textBox3);
-            this.tabPage1.Controls.Add(this.label5);
-            this.tabPage1.Controls.Add(this.textBox2);
-            this.tabPage1.Controls.Add(this.button2);
-            this.tabPage1.Controls.Add(this.radioButton2);
-            this.tabPage1.Controls.Add(this.radioButton1);
-            this.tabPage1.Controls.Add(this.label4);
-            this.tabPage1.Controls.Add(this.textBox1);
-            this.tabPage1.Controls.Add(this.dataGridView1);
-            this.tabPage1.Location = new System.Drawing.Point(4, 25);
-            this.tabPage1.Name = "tabPage1";
-            this.tabPage1.Padding = new System.Windows.Forms.Padding(3);
-            this.tabPage1.Size = new System.Drawing.Size(767, 494);
-            this.tabPage1.TabIndex = 0;
-            this.tabPage1.Text = "물품 조회";
-            this.tabPage1.UseVisualStyleBackColor = true;
+            this.productTabPage.Controls.Add(this.productSearchButton);
+            this.productTabPage.Controls.Add(this.radioButton2);
+            this.productTabPage.Controls.Add(this.radioButton1);
+            this.productTabPage.Controls.Add(this.label4);
+            this.productTabPage.Controls.Add(this.productSearchBox);
+            this.productTabPage.Controls.Add(this.dataGridView1);
+            this.productTabPage.Location = new System.Drawing.Point(4, 25);
+            this.productTabPage.Name = "productTabPage";
+            this.productTabPage.Padding = new System.Windows.Forms.Padding(3);
+            this.productTabPage.Size = new System.Drawing.Size(767, 494);
+            this.productTabPage.TabIndex = 0;
+            this.productTabPage.Text = "물품 조회";
+            this.productTabPage.UseVisualStyleBackColor = true;
             // 
-            // tabPage2
+            // productSearchButton
             // 
-            this.tabPage2.Controls.Add(this.textBox33);
-            this.tabPage2.Controls.Add(this.textBox32);
-            this.tabPage2.Controls.Add(this.textBox4);
-            this.tabPage2.Controls.Add(this.radioButton17);
-            this.tabPage2.Controls.Add(this.button14);
-            this.tabPage2.Controls.Add(this.button15);
-            this.tabPage2.Controls.Add(this.button16);
-            this.tabPage2.Controls.Add(this.label20);
-            this.tabPage2.Controls.Add(this.label21);
-            this.tabPage2.Controls.Add(this.textBox12);
-            this.tabPage2.Controls.Add(this.label22);
-            this.tabPage2.Controls.Add(this.textBox13);
-            this.tabPage2.Controls.Add(this.label23);
-            this.tabPage2.Controls.Add(this.textBox14);
-            this.tabPage2.Controls.Add(this.button17);
-            this.tabPage2.Controls.Add(this.radioButton7);
-            this.tabPage2.Controls.Add(this.radioButton8);
-            this.tabPage2.Controls.Add(this.label24);
-            this.tabPage2.Controls.Add(this.textBox15);
-            this.tabPage2.Controls.Add(this.dataGridView4);
-            this.tabPage2.Location = new System.Drawing.Point(4, 25);
-            this.tabPage2.Name = "tabPage2";
-            this.tabPage2.Padding = new System.Windows.Forms.Padding(3);
-            this.tabPage2.Size = new System.Drawing.Size(767, 494);
-            this.tabPage2.TabIndex = 1;
-            this.tabPage2.Text = "물품 신청/내역조회";
-            this.tabPage2.UseVisualStyleBackColor = true;
-            // 
-            // button1
-            // 
-            this.button1.Location = new System.Drawing.Point(658, 33);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(126, 27);
-            this.button1.TabIndex = 12;
-            this.button1.Text = "로그아웃";
-            this.button1.UseVisualStyleBackColor = true;
-            // 
-            // pictureBox1
-            // 
-            this.pictureBox1.Image = global::symcs_productManagement.Properties.Resources.image;
-            this.pictureBox1.Location = new System.Drawing.Point(12, 12);
-            this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(205, 45);
-            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
-            this.pictureBox1.TabIndex = 7;
-            this.pictureBox1.TabStop = false;
-            // 
-            // button4
-            // 
-            this.button4.Location = new System.Drawing.Point(578, 458);
-            this.button4.Name = "button4";
-            this.button4.Size = new System.Drawing.Size(183, 30);
-            this.button4.TabIndex = 39;
-            this.button4.Text = "수정";
-            this.button4.UseVisualStyleBackColor = true;
-            // 
-            // button3
-            // 
-            this.button3.Location = new System.Drawing.Point(578, 422);
-            this.button3.Name = "button3";
-            this.button3.Size = new System.Drawing.Size(183, 30);
-            this.button3.TabIndex = 38;
-            this.button3.Text = "추가";
-            this.button3.UseVisualStyleBackColor = true;
-            // 
-            // comboBox2
-            // 
-            this.comboBox2.FormattingEnabled = true;
-            this.comboBox2.Location = new System.Drawing.Point(578, 281);
-            this.comboBox2.Name = "comboBox2";
-            this.comboBox2.Size = new System.Drawing.Size(183, 23);
-            this.comboBox2.TabIndex = 37;
-            // 
-            // comboBox1
-            // 
-            this.comboBox1.FormattingEnabled = true;
-            this.comboBox1.Location = new System.Drawing.Point(578, 232);
-            this.comboBox1.Name = "comboBox1";
-            this.comboBox1.Size = new System.Drawing.Size(183, 23);
-            this.comboBox1.TabIndex = 36;
-            // 
-            // label9
-            // 
-            this.label9.AutoSize = true;
-            this.label9.Location = new System.Drawing.Point(575, 263);
-            this.label9.Name = "label9";
-            this.label9.Size = new System.Drawing.Size(37, 15);
-            this.label9.TabIndex = 35;
-            this.label9.Text = "위치";
-            // 
-            // label10
-            // 
-            this.label10.AutoSize = true;
-            this.label10.Location = new System.Drawing.Point(575, 214);
-            this.label10.Name = "label10";
-            this.label10.Size = new System.Drawing.Size(67, 15);
-            this.label10.TabIndex = 34;
-            this.label10.Text = "물품분류";
-            // 
-            // label8
-            // 
-            this.label8.AutoSize = true;
-            this.label8.Location = new System.Drawing.Point(575, 165);
-            this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(37, 15);
-            this.label8.TabIndex = 33;
-            this.label8.Text = "수량";
-            // 
-            // textBox5
-            // 
-            this.textBox5.Location = new System.Drawing.Point(578, 183);
-            this.textBox5.Name = "textBox5";
-            this.textBox5.Size = new System.Drawing.Size(183, 25);
-            this.textBox5.TabIndex = 32;
-            // 
-            // label6
-            // 
-            this.label6.AutoSize = true;
-            this.label6.Location = new System.Drawing.Point(575, 116);
-            this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(52, 15);
-            this.label6.TabIndex = 31;
-            this.label6.Text = "물품명";
-            // 
-            // textBox3
-            // 
-            this.textBox3.Location = new System.Drawing.Point(578, 134);
-            this.textBox3.Name = "textBox3";
-            this.textBox3.Size = new System.Drawing.Size(183, 25);
-            this.textBox3.TabIndex = 30;
-            // 
-            // label5
-            // 
-            this.label5.AutoSize = true;
-            this.label5.Location = new System.Drawing.Point(575, 68);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(67, 15);
-            this.label5.TabIndex = 29;
-            this.label5.Text = "물품코드";
-            // 
-            // textBox2
-            // 
-            this.textBox2.Location = new System.Drawing.Point(578, 86);
-            this.textBox2.Name = "textBox2";
-            this.textBox2.Size = new System.Drawing.Size(183, 25);
-            this.textBox2.TabIndex = 28;
-            // 
-            // button2
-            // 
-            this.button2.Location = new System.Drawing.Point(658, 31);
-            this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(103, 23);
-            this.button2.TabIndex = 27;
-            this.button2.Text = "검색";
-            this.button2.UseVisualStyleBackColor = true;
+            this.productSearchButton.Location = new System.Drawing.Point(658, 31);
+            this.productSearchButton.Name = "productSearchButton";
+            this.productSearchButton.Size = new System.Drawing.Size(103, 23);
+            this.productSearchButton.TabIndex = 27;
+            this.productSearchButton.Text = "검색";
+            this.productSearchButton.UseVisualStyleBackColor = true;
+            this.productSearchButton.Click += new System.EventHandler(this.productSearchButton_Click);
             // 
             // radioButton2
             // 
@@ -334,12 +160,12 @@
             this.label4.TabIndex = 22;
             this.label4.Text = "검색";
             // 
-            // textBox1
+            // productSearchBox
             // 
-            this.textBox1.Location = new System.Drawing.Point(6, 29);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(646, 25);
-            this.textBox1.TabIndex = 24;
+            this.productSearchBox.Location = new System.Drawing.Point(6, 29);
+            this.productSearchBox.Name = "productSearchBox";
+            this.productSearchBox.Size = new System.Drawing.Size(646, 25);
+            this.productSearchBox.TabIndex = 24;
             // 
             // dataGridView1
             // 
@@ -348,32 +174,58 @@
             this.dataGridView1.Name = "dataGridView1";
             this.dataGridView1.RowHeadersWidth = 51;
             this.dataGridView1.RowTemplate.Height = 27;
-            this.dataGridView1.Size = new System.Drawing.Size(563, 428);
+            this.dataGridView1.Size = new System.Drawing.Size(755, 428);
             this.dataGridView1.TabIndex = 23;
+            this.dataGridView1.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridView1_CellClick);
             // 
-            // textBox33
+            // requestTabPage
             // 
-            this.textBox33.Location = new System.Drawing.Point(707, 232);
-            this.textBox33.Name = "textBox33";
-            this.textBox33.Size = new System.Drawing.Size(53, 25);
-            this.textBox33.TabIndex = 68;
-            this.textBox33.Text = "일";
+            this.requestTabPage.Controls.Add(this.requestDay);
+            this.requestTabPage.Controls.Add(this.requestMonth);
+            this.requestTabPage.Controls.Add(this.requestYear);
+            this.requestTabPage.Controls.Add(this.radioButton17);
+            this.requestTabPage.Controls.Add(this.requestDeleteButton);
+            this.requestTabPage.Controls.Add(this.requestModifyButton);
+            this.requestTabPage.Controls.Add(this.requestAddButton);
+            this.requestTabPage.Controls.Add(this.label20);
+            this.requestTabPage.Controls.Add(this.label21);
+            this.requestTabPage.Controls.Add(this.requestAmountTextBox);
+            this.requestTabPage.Controls.Add(this.label22);
+            this.requestTabPage.Controls.Add(this.productIDTextBox2);
+            this.requestTabPage.Controls.Add(this.requestSearchButton);
+            this.requestTabPage.Controls.Add(this.radioButton7);
+            this.requestTabPage.Controls.Add(this.radioButton8);
+            this.requestTabPage.Controls.Add(this.label24);
+            this.requestTabPage.Controls.Add(this.requestSearchBox);
+            this.requestTabPage.Controls.Add(this.dataGridView4);
+            this.requestTabPage.Location = new System.Drawing.Point(4, 25);
+            this.requestTabPage.Name = "requestTabPage";
+            this.requestTabPage.Padding = new System.Windows.Forms.Padding(3);
+            this.requestTabPage.Size = new System.Drawing.Size(767, 494);
+            this.requestTabPage.TabIndex = 1;
+            this.requestTabPage.Text = "물품 신청/내역조회";
+            this.requestTabPage.UseVisualStyleBackColor = true;
             // 
-            // textBox32
+            // requestDay
             // 
-            this.textBox32.Location = new System.Drawing.Point(658, 232);
-            this.textBox32.Name = "textBox32";
-            this.textBox32.Size = new System.Drawing.Size(43, 25);
-            this.textBox32.TabIndex = 67;
-            this.textBox32.Text = "월";
+            this.requestDay.Location = new System.Drawing.Point(707, 178);
+            this.requestDay.Name = "requestDay";
+            this.requestDay.Size = new System.Drawing.Size(53, 25);
+            this.requestDay.TabIndex = 68;
             // 
-            // textBox4
+            // requestMonth
             // 
-            this.textBox4.Location = new System.Drawing.Point(575, 232);
-            this.textBox4.Name = "textBox4";
-            this.textBox4.Size = new System.Drawing.Size(77, 25);
-            this.textBox4.TabIndex = 66;
-            this.textBox4.Text = "년도";
+            this.requestMonth.Location = new System.Drawing.Point(658, 178);
+            this.requestMonth.Name = "requestMonth";
+            this.requestMonth.Size = new System.Drawing.Size(43, 25);
+            this.requestMonth.TabIndex = 67;
+            // 
+            // requestYear
+            // 
+            this.requestYear.Location = new System.Drawing.Point(575, 178);
+            this.requestYear.Name = "requestYear";
+            this.requestYear.Size = new System.Drawing.Size(77, 25);
+            this.requestYear.TabIndex = 66;
             // 
             // radioButton17
             // 
@@ -386,98 +238,77 @@
             this.radioButton17.Text = "신청일자로 찾기";
             this.radioButton17.UseVisualStyleBackColor = true;
             // 
-            // button14
+            // requestDeleteButton
             // 
-            this.button14.Location = new System.Drawing.Point(578, 458);
-            this.button14.Name = "button14";
-            this.button14.Size = new System.Drawing.Size(183, 30);
-            this.button14.TabIndex = 64;
-            this.button14.Text = "삭제";
-            this.button14.UseVisualStyleBackColor = true;
+            this.requestDeleteButton.Location = new System.Drawing.Point(578, 458);
+            this.requestDeleteButton.Name = "requestDeleteButton";
+            this.requestDeleteButton.Size = new System.Drawing.Size(183, 30);
+            this.requestDeleteButton.TabIndex = 64;
+            this.requestDeleteButton.Text = "삭제";
+            this.requestDeleteButton.UseVisualStyleBackColor = true;
+            this.requestDeleteButton.Click += new System.EventHandler(this.requestDeleteButton_Click);
             // 
-            // button15
+            // requestModifyButton
             // 
-            this.button15.Location = new System.Drawing.Point(578, 422);
-            this.button15.Name = "button15";
-            this.button15.Size = new System.Drawing.Size(183, 30);
-            this.button15.TabIndex = 63;
-            this.button15.Text = "수정";
-            this.button15.UseVisualStyleBackColor = true;
+            this.requestModifyButton.Location = new System.Drawing.Point(578, 422);
+            this.requestModifyButton.Name = "requestModifyButton";
+            this.requestModifyButton.Size = new System.Drawing.Size(183, 30);
+            this.requestModifyButton.TabIndex = 63;
+            this.requestModifyButton.Text = "수정";
+            this.requestModifyButton.UseVisualStyleBackColor = true;
+            this.requestModifyButton.Click += new System.EventHandler(this.requestModifyButton_Click);
             // 
-            // button16
+            // requestAddButton
             // 
-            this.button16.Location = new System.Drawing.Point(578, 386);
-            this.button16.Name = "button16";
-            this.button16.Size = new System.Drawing.Size(183, 30);
-            this.button16.TabIndex = 62;
-            this.button16.Text = "추가";
-            this.button16.UseVisualStyleBackColor = true;
+            this.requestAddButton.Location = new System.Drawing.Point(578, 386);
+            this.requestAddButton.Name = "requestAddButton";
+            this.requestAddButton.Size = new System.Drawing.Size(183, 30);
+            this.requestAddButton.TabIndex = 62;
+            this.requestAddButton.Text = "추가";
+            this.requestAddButton.UseVisualStyleBackColor = true;
+            this.requestAddButton.Click += new System.EventHandler(this.requestAddButton_Click_1);
             // 
             // label20
             // 
             this.label20.AutoSize = true;
-            this.label20.Location = new System.Drawing.Point(575, 214);
+            this.label20.Location = new System.Drawing.Point(575, 160);
             this.label20.Name = "label20";
-            this.label20.Size = new System.Drawing.Size(67, 15);
+            this.label20.Size = new System.Drawing.Size(156, 15);
             this.label20.TabIndex = 59;
-            this.label20.Text = "신청일자";
+            this.label20.Text = "신청일자 (년도/월/일)";
             // 
             // label21
             // 
             this.label21.AutoSize = true;
-            this.label21.Location = new System.Drawing.Point(575, 165);
+            this.label21.Location = new System.Drawing.Point(575, 111);
             this.label21.Name = "label21";
             this.label21.Size = new System.Drawing.Size(67, 15);
             this.label21.TabIndex = 58;
             this.label21.Text = "신청수량";
             // 
-            // textBox12
+            // requestAmountTextBox
             // 
-            this.textBox12.Location = new System.Drawing.Point(578, 183);
-            this.textBox12.Name = "textBox12";
-            this.textBox12.Size = new System.Drawing.Size(183, 25);
-            this.textBox12.TabIndex = 57;
+            this.requestAmountTextBox.Location = new System.Drawing.Point(578, 129);
+            this.requestAmountTextBox.Name = "requestAmountTextBox";
+            this.requestAmountTextBox.Size = new System.Drawing.Size(183, 25);
+            this.requestAmountTextBox.TabIndex = 57;
             // 
-            // label22
+            // productIDTextBox2
             // 
-            this.label22.AutoSize = true;
-            this.label22.Location = new System.Drawing.Point(575, 116);
-            this.label22.Name = "label22";
-            this.label22.Size = new System.Drawing.Size(67, 15);
-            this.label22.TabIndex = 56;
-            this.label22.Text = "물품코드";
+            this.productIDTextBox2.Location = new System.Drawing.Point(578, 80);
+            this.productIDTextBox2.Name = "productIDTextBox2";
+            this.productIDTextBox2.Size = new System.Drawing.Size(183, 25);
+            this.productIDTextBox2.TabIndex = 55;
             // 
-            // textBox13
+            // requestSearchButton
             // 
-            this.textBox13.Location = new System.Drawing.Point(578, 134);
-            this.textBox13.Name = "textBox13";
-            this.textBox13.Size = new System.Drawing.Size(183, 25);
-            this.textBox13.TabIndex = 55;
-            // 
-            // label23
-            // 
-            this.label23.AutoSize = true;
-            this.label23.Location = new System.Drawing.Point(575, 68);
-            this.label23.Name = "label23";
-            this.label23.Size = new System.Drawing.Size(67, 15);
-            this.label23.TabIndex = 54;
-            this.label23.Text = "신청번호";
-            // 
-            // textBox14
-            // 
-            this.textBox14.Location = new System.Drawing.Point(578, 86);
-            this.textBox14.Name = "textBox14";
-            this.textBox14.Size = new System.Drawing.Size(183, 25);
-            this.textBox14.TabIndex = 53;
-            // 
-            // button17
-            // 
-            this.button17.Location = new System.Drawing.Point(658, 31);
-            this.button17.Name = "button17";
-            this.button17.Size = new System.Drawing.Size(103, 23);
-            this.button17.TabIndex = 52;
-            this.button17.Text = "검색";
-            this.button17.UseVisualStyleBackColor = true;
+            this.requestSearchButton.Location = new System.Drawing.Point(658, 31);
+            this.requestSearchButton.Name = "requestSearchButton";
+            this.requestSearchButton.Size = new System.Drawing.Size(103, 23);
+            this.requestSearchButton.TabIndex = 52;
+            this.requestSearchButton.Text = "검색";
+            this.requestSearchButton.UseVisualStyleBackColor = true;
+            this.requestSearchButton.Click += new System.EventHandler(this.requestSearchButton_Click);
             // 
             // radioButton7
             // 
@@ -509,12 +340,12 @@
             this.label24.TabIndex = 47;
             this.label24.Text = "검색";
             // 
-            // textBox15
+            // requestSearchBox
             // 
-            this.textBox15.Location = new System.Drawing.Point(6, 29);
-            this.textBox15.Name = "textBox15";
-            this.textBox15.Size = new System.Drawing.Size(646, 25);
-            this.textBox15.TabIndex = 49;
+            this.requestSearchBox.Location = new System.Drawing.Point(6, 29);
+            this.requestSearchBox.Name = "requestSearchBox";
+            this.requestSearchBox.Size = new System.Drawing.Size(646, 25);
+            this.requestSearchBox.TabIndex = 49;
             // 
             // dataGridView4
             // 
@@ -525,6 +356,36 @@
             this.dataGridView4.RowTemplate.Height = 27;
             this.dataGridView4.Size = new System.Drawing.Size(563, 428);
             this.dataGridView4.TabIndex = 48;
+            this.dataGridView4.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridView4_CellClick);
+            // 
+            // button1
+            // 
+            this.button1.Location = new System.Drawing.Point(658, 33);
+            this.button1.Name = "button1";
+            this.button1.Size = new System.Drawing.Size(126, 27);
+            this.button1.TabIndex = 12;
+            this.button1.Text = "로그아웃";
+            this.button1.UseVisualStyleBackColor = true;
+            this.button1.Click += new System.EventHandler(this.button1_Click_1);
+            // 
+            // pictureBox1
+            // 
+            this.pictureBox1.Image = global::symcs_productManagement.Properties.Resources.image;
+            this.pictureBox1.Location = new System.Drawing.Point(12, 12);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(205, 45);
+            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pictureBox1.TabIndex = 7;
+            this.pictureBox1.TabStop = false;
+            // 
+            // label22
+            // 
+            this.label22.AutoSize = true;
+            this.label22.Location = new System.Drawing.Point(575, 62);
+            this.label22.Name = "label22";
+            this.label22.Size = new System.Drawing.Size(67, 15);
+            this.label22.TabIndex = 56;
+            this.label22.Text = "물품코드";
             // 
             // UserForm
             // 
@@ -541,13 +402,13 @@
             this.Name = "UserForm";
             this.Text = "물품관리시스템";
             this.tabControl1.ResumeLayout(false);
-            this.tabPage1.ResumeLayout(false);
-            this.tabPage1.PerformLayout();
-            this.tabPage2.ResumeLayout(false);
-            this.tabPage2.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
+            this.productTabPage.ResumeLayout(false);
+            this.productTabPage.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
+            this.requestTabPage.ResumeLayout(false);
+            this.requestTabPage.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView4)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -560,46 +421,32 @@
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.TabControl tabControl1;
-        private System.Windows.Forms.TabPage tabPage1;
-        private System.Windows.Forms.TabPage tabPage2;
+        private System.Windows.Forms.TabPage productTabPage;
+        private System.Windows.Forms.TabPage requestTabPage;
         private System.Windows.Forms.Button button1;
-        private System.Windows.Forms.Button button4;
-        private System.Windows.Forms.Button button3;
-        private System.Windows.Forms.ComboBox comboBox2;
-        private System.Windows.Forms.ComboBox comboBox1;
-        private System.Windows.Forms.Label label9;
-        private System.Windows.Forms.Label label10;
-        private System.Windows.Forms.Label label8;
-        private System.Windows.Forms.TextBox textBox5;
-        private System.Windows.Forms.Label label6;
-        private System.Windows.Forms.TextBox textBox3;
-        private System.Windows.Forms.Label label5;
-        private System.Windows.Forms.TextBox textBox2;
-        private System.Windows.Forms.Button button2;
+        private System.Windows.Forms.Button productSearchButton;
         private System.Windows.Forms.RadioButton radioButton2;
         private System.Windows.Forms.RadioButton radioButton1;
         private System.Windows.Forms.Label label4;
-        private System.Windows.Forms.TextBox textBox1;
+        private System.Windows.Forms.TextBox productSearchBox;
         private System.Windows.Forms.DataGridView dataGridView1;
-        private System.Windows.Forms.TextBox textBox33;
-        private System.Windows.Forms.TextBox textBox32;
-        private System.Windows.Forms.TextBox textBox4;
+        private System.Windows.Forms.TextBox requestDay;
+        private System.Windows.Forms.TextBox requestMonth;
+        private System.Windows.Forms.TextBox requestYear;
         private System.Windows.Forms.RadioButton radioButton17;
-        private System.Windows.Forms.Button button14;
-        private System.Windows.Forms.Button button15;
-        private System.Windows.Forms.Button button16;
+        private System.Windows.Forms.Button requestDeleteButton;
+        private System.Windows.Forms.Button requestModifyButton;
+        private System.Windows.Forms.Button requestAddButton;
         private System.Windows.Forms.Label label20;
         private System.Windows.Forms.Label label21;
-        private System.Windows.Forms.TextBox textBox12;
-        private System.Windows.Forms.Label label22;
-        private System.Windows.Forms.TextBox textBox13;
-        private System.Windows.Forms.Label label23;
-        private System.Windows.Forms.TextBox textBox14;
-        private System.Windows.Forms.Button button17;
+        private System.Windows.Forms.TextBox requestAmountTextBox;
+        private System.Windows.Forms.TextBox productIDTextBox2;
+        private System.Windows.Forms.Button requestSearchButton;
         private System.Windows.Forms.RadioButton radioButton7;
         private System.Windows.Forms.RadioButton radioButton8;
         private System.Windows.Forms.Label label24;
-        private System.Windows.Forms.TextBox textBox15;
+        private System.Windows.Forms.TextBox requestSearchBox;
         private System.Windows.Forms.DataGridView dataGridView4;
+        private System.Windows.Forms.Label label22;
     }
 }

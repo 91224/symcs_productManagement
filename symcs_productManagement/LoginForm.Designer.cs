@@ -1,6 +1,6 @@
 ﻿namespace symcs_productManagement
 {
-    partial class Form1
+    partial class LoginForm
     {
         /// <summary>
         /// 필수 디자이너 변수입니다.
@@ -30,15 +30,13 @@
         {
             this.label1 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
-            this.textBox1 = new System.Windows.Forms.TextBox();
-            this.textBox2 = new System.Windows.Forms.TextBox();
+            this.employeeIDTextBox = new System.Windows.Forms.TextBox();
+            this.passwordTextBox = new System.Windows.Forms.TextBox();
             this.label3 = new System.Windows.Forms.Label();
-            this.comboBox1 = new System.Windows.Forms.ComboBox();
+            this.departmentComboBox = new System.Windows.Forms.ComboBox();
             this.label4 = new System.Windows.Forms.Label();
-            this.button1 = new System.Windows.Forms.Button();
+            this.loginButton = new System.Windows.Forms.Button();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
-            this.button2 = new System.Windows.Forms.Button();
-            this.button3 = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
             // 
@@ -60,19 +58,21 @@
             this.label2.TabIndex = 2;
             this.label2.Text = "사원번호";
             // 
-            // textBox1
+            // employeeIDTextBox
             // 
-            this.textBox1.Location = new System.Drawing.Point(116, 179);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(174, 25);
-            this.textBox1.TabIndex = 3;
+            this.employeeIDTextBox.Location = new System.Drawing.Point(116, 179);
+            this.employeeIDTextBox.Name = "employeeIDTextBox";
+            this.employeeIDTextBox.Size = new System.Drawing.Size(174, 25);
+            this.employeeIDTextBox.TabIndex = 3;
+            this.employeeIDTextBox.TextChanged += new System.EventHandler(this.employeeIDTextBox_TextChanged);
             // 
-            // textBox2
+            // passwordTextBox
             // 
-            this.textBox2.Location = new System.Drawing.Point(116, 222);
-            this.textBox2.Name = "textBox2";
-            this.textBox2.Size = new System.Drawing.Size(174, 25);
-            this.textBox2.TabIndex = 5;
+            this.passwordTextBox.Location = new System.Drawing.Point(116, 222);
+            this.passwordTextBox.Name = "passwordTextBox";
+            this.passwordTextBox.Size = new System.Drawing.Size(174, 25);
+            this.passwordTextBox.TabIndex = 5;
+            this.passwordTextBox.TextChanged += new System.EventHandler(this.passwordTextBox_TextChanged);
             // 
             // label3
             // 
@@ -83,13 +83,14 @@
             this.label3.TabIndex = 4;
             this.label3.Text = "비밀번호";
             // 
-            // comboBox1
+            // departmentComboBox
             // 
-            this.comboBox1.FormattingEnabled = true;
-            this.comboBox1.Location = new System.Drawing.Point(116, 138);
-            this.comboBox1.Name = "comboBox1";
-            this.comboBox1.Size = new System.Drawing.Size(174, 23);
-            this.comboBox1.TabIndex = 6;
+            this.departmentComboBox.FormattingEnabled = true;
+            this.departmentComboBox.Location = new System.Drawing.Point(116, 138);
+            this.departmentComboBox.Name = "departmentComboBox";
+            this.departmentComboBox.Size = new System.Drawing.Size(174, 23);
+            this.departmentComboBox.TabIndex = 6;
+            this.departmentComboBox.SelectedIndexChanged += new System.EventHandler(this.departmentComboBox_SelectedIndexChanged);
             // 
             // label4
             // 
@@ -100,17 +101,18 @@
             this.label4.TabIndex = 7;
             this.label4.Text = "부서";
             // 
-            // button1
+            // loginButton
             // 
-            this.button1.BackColor = System.Drawing.SystemColors.HotTrack;
-            this.button1.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.button1.ForeColor = System.Drawing.SystemColors.ControlLightLight;
-            this.button1.Location = new System.Drawing.Point(28, 276);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(262, 33);
-            this.button1.TabIndex = 8;
-            this.button1.Text = "로그인";
-            this.button1.UseVisualStyleBackColor = false;
+            this.loginButton.BackColor = System.Drawing.SystemColors.HotTrack;
+            this.loginButton.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.loginButton.ForeColor = System.Drawing.SystemColors.ControlLightLight;
+            this.loginButton.Location = new System.Drawing.Point(28, 276);
+            this.loginButton.Name = "loginButton";
+            this.loginButton.Size = new System.Drawing.Size(262, 33);
+            this.loginButton.TabIndex = 8;
+            this.loginButton.Text = "로그인";
+            this.loginButton.UseVisualStyleBackColor = false;
+            this.loginButton.Click += new System.EventHandler(this.loginButton_Click);
             // 
             // pictureBox1
             // 
@@ -122,44 +124,22 @@
             this.pictureBox1.TabIndex = 0;
             this.pictureBox1.TabStop = false;
             // 
-            // button2
-            // 
-            this.button2.Location = new System.Drawing.Point(12, 315);
-            this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(162, 26);
-            this.button2.TabIndex = 9;
-            this.button2.Text = "(임시) 관리자폼으로";
-            this.button2.UseVisualStyleBackColor = true;
-            this.button2.Click += new System.EventHandler(this.button2_Click);
-            // 
-            // button3
-            // 
-            this.button3.Location = new System.Drawing.Point(182, 315);
-            this.button3.Name = "button3";
-            this.button3.Size = new System.Drawing.Size(103, 26);
-            this.button3.TabIndex = 10;
-            this.button3.Text = "유저폼으로";
-            this.button3.UseVisualStyleBackColor = true;
-            this.button3.Click += new System.EventHandler(this.button3_Click);
-            // 
-            // Form1
+            // LoginForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 15F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
-            this.ClientSize = new System.Drawing.Size(317, 345);
-            this.Controls.Add(this.button3);
-            this.Controls.Add(this.button2);
-            this.Controls.Add(this.button1);
+            this.ClientSize = new System.Drawing.Size(317, 330);
+            this.Controls.Add(this.loginButton);
             this.Controls.Add(this.label4);
-            this.Controls.Add(this.comboBox1);
-            this.Controls.Add(this.textBox2);
+            this.Controls.Add(this.departmentComboBox);
+            this.Controls.Add(this.passwordTextBox);
             this.Controls.Add(this.label3);
-            this.Controls.Add(this.textBox1);
+            this.Controls.Add(this.employeeIDTextBox);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.pictureBox1);
-            this.Name = "Form1";
+            this.Name = "LoginForm";
             this.Text = "Login";
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
@@ -172,14 +152,12 @@
         private System.Windows.Forms.PictureBox pictureBox1;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.TextBox textBox1;
-        private System.Windows.Forms.TextBox textBox2;
+        private System.Windows.Forms.TextBox employeeIDTextBox;
+        private System.Windows.Forms.TextBox passwordTextBox;
         private System.Windows.Forms.Label label3;
-        private System.Windows.Forms.ComboBox comboBox1;
+        private System.Windows.Forms.ComboBox departmentComboBox;
         private System.Windows.Forms.Label label4;
-        private System.Windows.Forms.Button button1;
-        private System.Windows.Forms.Button button2;
-        private System.Windows.Forms.Button button3;
+        private System.Windows.Forms.Button loginButton;
     }
 }
 
